@@ -1,0 +1,6 @@
+{
+  "name": "CampusLedger — College Club, Event & Equipment Inventory",
+  "description": "Normalized 3NF relational database application for managing college clubs, student memberships, campus events, equipment inventory, checkouts, analytical reports, and SQL queries.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
