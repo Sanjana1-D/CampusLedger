@@ -1,4 +1,4 @@
-import { DatabaseState } from '../types/database.ts';
+import type { DatabaseState } from '../types/database.ts';
 
 export function createInitialSeedState(): DatabaseState {
   return {

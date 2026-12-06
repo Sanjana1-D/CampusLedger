@@ -1,5 +1,5 @@
-import { DatabaseState, SqlQueryResult } from '../types/database.ts';
-import { RelationalStore } from './relationalStore.ts';
+import type { DatabaseState, SqlQueryResult } from '../types/database.ts';
+import type { RelationalStore } from './relationalStore.ts';
 
 type Row = Record<string, unknown>;
 
